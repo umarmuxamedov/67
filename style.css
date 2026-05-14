@@ -1,0 +1,170 @@
+/* Базовый сброс */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    list-style: none;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+body {
+    background-color: #f6f6f6;
+    color: #333;
+}
+
+.container {
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Хедер */
+.header {
+    background: #fff;
+    padding: 20px 0;
+    border-bottom: 1px solid #eee;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.02);
+}
+
+.nav__bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img { width: 150px; }
+
+.list { display: flex; gap: 40px; }
+
+.list__link {
+    font-weight: 500;
+    font-size: 20px;
+    color: #bcaaaa;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    position: relative;
+}
+
+.list__link:hover, .list__link.active { color: #ef400f; }
+
+.list__link::after {
+    content: "";
+    position: absolute;
+    width: 0%; height: 4px;
+    background-color: #ef400f;
+    bottom: -25px; left: 50%;
+    border-radius: 10px;
+    transition: 0.4s;
+}
+
+.list__link:hover::after, .list__link.active::after { width: 100%; left: 0; }
+
+.nav__right { display: flex; align-items: center; gap: 20px; }
+
+.post {
+    display: flex; align-items: center; gap: 10px;
+    padding: 8px 15px; border: 3px solid #ef400f;
+    border-radius: 15px; color: #ef400f;
+    font-weight: 600; font-size: 20px;
+}
+
+.post span {
+    background: #ef400f; color: #fff;
+    width: 24px; height: 24px;
+    display: flex; align-items: center; justify-content: center;
+    border-radius: 5px; font-size: 18px;
+}
+
+.user__avatar img { width: 45px; height: 45px; border-radius: 50%; background: #ddd; }
+
+/* Main Section */
+.main { padding: 40px 0; }
+
+.main__top {
+    display: flex; justify-content: space-between;
+    align-items: center; margin-bottom: 50px;
+}
+
+.magazin { display: flex; align-items: center; gap: 15px; }
+.title { color: #0d0c5c; font-size: 44px; font-weight: 700; }
+
+.search__form {
+    display: flex; background: #000;
+    border-radius: 20px; padding: 5px; width: 400px;
+}
+
+.search__form input {
+    background: transparent; border: none; color: #fff;
+    padding: 10px 15px; flex: 1; outline: none; font-size: 16px;
+}
+
+.search__form button {
+    background: #0d0c5c; color: #fff; border: none;
+    padding: 10px 25px; border-radius: 15px; cursor: pointer;
+}
+
+.history {
+    color: #ef400f; font-weight: 600; font-size: 28px;
+    display: flex; align-items: center; gap: 10px;
+}
+
+/* Сетка и Карточки */
+.product__grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: #fff;
+    border-radius: 40px;
+    padding: 40px 20px; /* СТРОГО 40px сверху и снизу */
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between; /* Распределяет контент симметрично */
+    min-height: 400px;
+}
+
+.card:hover { transform: translateY(-10px); }
+
+.card__media {
+    height: 120px;
+    display: flex; align-items: center; justify-content: center;
+}
+
+.card__img { max-width: 100%; max-height: 100%; object-fit: contain; }
+
+.card__name { font-size: 19px; font-weight: 600; }
+
+.card__price {
+    display: flex; align-items: center; gap: 8px;
+    font-size: 20px; font-weight: 600; color: #444;
+}
+
+.card__coin { width: 26px; }
+
+.card__stock { font-size: 14px; color: #b1b1b1; }
+
+/* Футер */
+.footer {
+    background: #fff; padding: 30px 0;
+    margin-top: 80px; border-top: 1px solid #eee;
+}
+
+.footer__content { display: flex; justify-content: space-between; align-items: center; }
+
+.footer__text { color: #444; font-size: 16px; flex: 1; }
+
+.footer__logo { flex: 1; display: flex; justify-content: center; }
+.footer__logo img { height: 35px; }
+
+.footer__link {
+    color: #444; text-decoration: underline;
+    font-size: 16px; flex: 1; text-align: right;
+}
